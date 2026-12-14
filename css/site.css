@@ -1,0 +1,42 @@
+/* Shared typography for subpages (Blog, Design, Contact Me, blog posts,
+   research highlight pages), matching the homepage (index.html).
+   Link this AFTER each page's inline <style> so it takes precedence. */
+
+body {
+    font-family: 'Work Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 400;
+    color: #37352F;
+    line-height: 1.6;
+}
+
+a:hover,
+a:active {
+    color: var(--accent-hover);
+    text-decoration: none;
+}
+
+/* Headings: Montserrat small caps, same as the homepage */
+h1,
+h2 {
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-variant: small-caps;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+    color: #37352F;
+}
+
+h2 {
+    font-size: 1.5em;
+}
+
+h1 a,
+h1 a:hover {
+    color: #37352F;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Header nav: same bracket links as the homepage */
+ul.nav-links li a {
+    text-decoration: none;
+}
